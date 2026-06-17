@@ -1,0 +1,920 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Autostore Website</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+    />
+  </head>
+  <body class="overflow-x-hidden space-y-3">
+    <div class="flex border-gray-300 w-full max-w-4xl h-12 mt-10 ">
+      <!----logo---->
+      <img src="/images/logo.svg" class="w-40 ml-5" alt="" />
+      <!----Categories---->
+
+      <div class="flex justify-center mr-50">
+        <select
+          class="ml-20 h-full border px-6 border-gray-300 outline-none text-gray-700 bg-white flex-1 appearance-none"
+        >
+          <option>All Categories</option>
+          <option>Engine Parts</option>
+          <option>Tires</option>
+          <option>Accessories</option>
+        </select>
+
+        <!-----Search Input----->
+        <input
+          type="text"
+          placeholder="search products..."
+          class="flex-1 px-35 pl-5 h-full outline-none border-gray-300 text-gray-600 border text-left"
+        />
+        <!----Search Button---->
+        <button
+          class="bg-red-500 rounded-r-lg hover:bg-red-600 h-full px-5 text-white text-xl transition"
+        >
+          <i
+            class="fa-solid fa-magnifying-glass"
+            style="color: rgb(241, 240, 240)"
+          ></i>
+        </button>
+
+        <!----button1---->
+        <div class="flex gap-4 ">
+          <div
+            class="border-2 border-gray-300 px-[15px] py-[10px] rounded-lg ml-20 hover:border-olive-950"
+          >
+            <i class="fa-solid fa-heart" style="color: rgb(17, 17, 17)"></i>
+          </div>
+          <!-----button2----->
+          <div
+            class="relative inline-flex border border-gray-300 w-70 hover:border-olive-950 rounded-sm -mr-5"
+          >
+            <!--cart section-->
+            <div
+              class="relative inline-block items-center justify-center px-3 py-5 border-r border-gray-300 hover:border-olive-950"
+            >
+            <div class="text-xl text-gray-900 flex items-center justify-center -py-4">
+              <i
+                class="fa-sharp fa-solid fa-basket-shopping"
+              ></i>
+            </div>
+              <!--Notification badge-->
+              <div class="absolute-top-4 left-16">
+                <div
+                  class="absolute -top-2 -right-3 flex h-5 w-5 items-center justify-center rounded-full bg-red-500 text-xs font-bold text-white"
+                >
+                  0
+                </div>
+              </div>
+            </div>
+            <!---text section-->
+            <div class="flex items-center px-8 py-5">
+              <p class="text-gray-500 text-md">
+                My Cart
+                <span class="text-red-500 font-semibold">$0.00</span>
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!--Bottom Row: Navigation Links Menu-->
+    <div class="border-b-3 border-lg border-red-500 mt-5">
+      <div class="max-w-7x1 mx-auto px-4 flex justify-center gap-2 text-center">
+        <!--Primary Highlight Categories Anchor Button-->
+        <div
+          class="bg-linear-to-b from-zinc-300 to-gray-100 hover:bg-red-500 text-gray-800  font-bold text-xs uppercase tracking-wider  px-6 py-4 flex gap-6 cursor-pointer transition-colors rounded "
+        >
+          <span class="overflow-auto whitespace-pre text-center justify-center">ALL CATEGORIES</span>
+          <i class="fa-solid fa-bars" style="color: rgb(2, 2, 2)"></i>
+        </div>
+        <!--Main Navigation Menu Links-->
+        <nav
+          class="flex items-center justify-center gap-10 text-sm font-bold uppercase tracking-wider text-gray-700 justify-between  whitespace-nowrap overflow-auto"
+        >
+        <a
+            href="#"
+            class="hover:bg-red-600 hover:text-red-50 border-1 border-[white] rounded-t-sm p-3 transition flex items-center gap-1 py-4"
+            >HOME<i class="fa-solid fa-angle-down" style="color: rgb(9, 9, 9)"></i></a> 
+            
+          <a
+            href="#"
+            class="hover:bg-red-600 border-1 border-[white] rounded-t-sm p-3 transition flex items-center gap-1 py-4  hover:text-gray-50"
+            >DEALS</a
+          >
+          <a
+            href="#"
+            class="hover:bg-red-600 border-1 border-[white] rounded-t-sm p-3 transition flex items-center gap-1 py-4 text-center hover:text-gray-50"
+            >UNDER $100</a
+          >
+          <a
+            href="#"
+            class="hover:bg-red-600 border-1 border-[white] rounded-t-sm p-3 transition flex text-center  py-4 hover:text-gray-50 "
+            >NEW ARRIVALS</a
+          >
+          <a
+            href="#"
+            class="hover:bg-red-600 border-1 border-[white] rounded-t-sm p-3 transition flex items-center gap-1 py-4 hover:text-gray-50"
+            >BLOG</a
+          >
+          <a
+            href="#"
+            class="hover:bg-red-600 border-1 border-[white] rounded-t-sm p-3 transition flex items-center gap-1 text-center py-4 hover:text-gray-50"
+            >ABOUT US</a
+          >
+          <a
+            href="#"
+            class="hover:bg-red-600 border-1 border-[white] rounded-t-sm p-3 transition flex items-center gap-1 text-center py-4 hover:text-gray-50"
+            >CONTACT US</a
+          >
+        </nav>
+      </div>
+    </div>
+    <!----Background-Body---->
+    <div class="justify-center items-center flex relative">
+      <img src="/images/item-1.jpg" alt="">
+    </div>
+    <!----Automotive and Truck Parts---->
+    <div class="m-20 items-center justify-center text-center">
+    <div>
+      <h4 class="text-gray-400 font-semibold "><pre> OVER    AUTOMOTIVE AND TRUCK PARTS</pre></h4>
+    </div>
+    <div class=" flex items-center justify-between mt-5 gap-5 grid grid-cols-1 md:grid-cols-4">
+      <p class="border-1 border-gray-200 pr-10 py-3 rounded block text-gray-700 font-medium border-t-0 rounded-t-sm ">Select Maker</p>
+      <p class="border-1 border-gray-200 pr-10 py-3 rounded block text-gray-700 font-medium border-t-0 rounded-t-sm ">Select Model</p>
+        <p class="border-1 border-gray-200 pr-10 py-3 rounded block text-gray-700 font-medium border-t-0 rounded-t-sm ">Select Year</p>
+        <div class="flex items-center justify-center p-6 -gap-4">
+        <button class="bg-red-600 hover:bg-red-700 text-white font-semibold px-10 py-4 uppercase transition rounded-sm flex gap-3 items-center justify-between"><i class="fa-solid fa-magnifying-glass font-semibold"></i>SEARCH</button>
+        </div>
+    </div>
+    </div>
+    <!----Best Sellers---->
+    <div class="py-10">
+      <div class="max-w-7xl mx-auto px-4 best" >
+       <!----Heading---->
+       <p class="text-red-500 text-center font-[cinzel-black]">TOP SALE ON THIS WEEK</p>
+       <h2 class="text-4xl font-bold text-center mb-10 uppercase font-[cinzel-black]">
+        <span class="text-red-500 font-bold  items-center text-red-500">.</span>
+        BEST SELLERS
+        <span class="text-red-500 font-bold  items-center text-red-500">.</span>
+      </h2>
+     <!----product Grid---->
+     <div class="grid grid-cols-2 sm:grid-cols-2 lg:grid-cols-4 gap-8">
+
+      <!----ACDelco---->
+      <div class="relative bg-white border border-gray-200 group hover:shadow-xl transition duration-500">
+        <img src=" /images/acdelco.jpg" alt="" class="w-full h-64 object-contain p-4 border-b-1 border-b-gray-200 hover:border-b-1">
+        <!---- Add to Cart Bar ---->
+        <div class="hidden group-hover:inline-flex w-[100%]  h-12 items-center bg-stone-900 text-white border border-zinc-600">
+          <!-- left icon -->
+           <button class="w-12 h-full items-center justify-center border-r border-zinc-600 hover:bg-red-500">
+            <input type="checkbox" class="w-3 h-3 accent-white">
+           </button>
+           <!-- center Text -->
+            <button class="flex-1 h-full flex items-center justify-center font-semibold uppercase tracking-wide border-r border-zinc-600 hover:bg-red-500">
+              Add to Cart
+            </button>
+            <!-- Right Icon -->
+             <button class="w-12 h-full flex items-center justify-center hover:bg-red-500">
+              <input type="checkbox" class="w-3 h-3 accent-white">
+             </button>
+        </div>
+      <div class="p-4 text-center">
+        <h3 class="uppercase text-sm truncate hover:text-red-500">
+          ACDelco 335 Professional
+        </h3>
+        <!----stars---->
+        <div class="text-yellow-400 my-2">
+         *****
+        </div>
+        <p>$83.00</p>
+        </div>
+      </div>
+      <!-- ROAD WARRIOR -->
+       <div class="relative bg-white border border-gray-200 group hover:shadow-xl transition duration-500">
+        <img src="/images/road warrior.jpg" alt="" class="w-full h-64 object-contain p-4 border-b-1 border-b-gray-200 hover:border-b-1">
+        <!---- Add to Cart Bar ---->
+        <div class="hidden group-hover:inline-flex w-[100%]  h-12 items-center bg-stone-900 text-white border border-zinc-600">
+          <!-- left icon -->
+           <button class="w-12 h-full items-center justify-center border-r border-zinc-600 hover:bg-red-500">
+            <input type="checkbox" class="w-3 h-3 accent-white">
+           </button>
+           <!-- center Text -->
+            <button class="flex-1 h-full flex items-center justify-center font-semibold uppercase tracking-wide border-r border-zinc-600 hover:bg-red-500">
+              Add to Cart
+            </button>
+            <!-- Right Icon -->
+             <button class="w-12 h-full flex items-center justify-center hover:bg-red-500">
+              <input type="checkbox" class="w-3 h-3 accent-white">
+             </button>
+        </div>
+      <div class="p-4 text-center">
+        <h3 class="uppercase text-sm truncate hover:text-red-500">
+          ROAD WARRIOR HUB PILOT
+        </h3>
+        <!----stars---->
+        <div class="text-yellow-400 my-2">
+         *****
+        </div>
+        <p>$1.90</p>
+        </div>
+      </div>
+       <!-- Car Easy Installation -->
+        <div class="relative bg-white border border-gray-200 group hover:shadow-xl transition duration-500">
+        <img src="/images/car easy.jpg" alt="" class="w-full h-64 object-contain p-4 border-b-1 border-b-gray-200 hover:border-b-1">
+        <!---- Add to Cart Bar ---->
+        <div class="hidden group-hover:inline-flex w-[100%]  h-12 items-center bg-stone-900 text-white border border-zinc-600">
+          <!-- left icon -->
+           <button class="w-12 h-full items-center justify-center border-r border-zinc-600 hover:bg-red-500">
+            <input type="checkbox" class="w-3 h-3 accent-white">
+           </button>
+           <!-- center Text -->
+            <button class="flex-1 h-full flex items-center justify-center font-semibold uppercase tracking-wide border-r border-zinc-600 hover:bg-red-500">
+              Add to Cart
+            </button>
+            <!-- Right Icon -->
+             <button class="w-12 h-full flex items-center justify-center hover:bg-red-500">
+              <input type="checkbox" class="w-3 h-3 accent-white">
+             </button>
+        </div>
+      <div class="p-4 text-center">
+        <h3 class="uppercase text-sm truncate hover:text-red-500">
+        CAR EASY INSTALLATION FO....
+        </h3>
+        <!----stars---->
+        <div class="text-yellow-400 my-2">
+         *****
+        </div>
+        <p>$125.00</p>
+        </div>
+      </div>
+      <!-- Hankook Dynapro off-road -->
+       <div class="relative bg-white border border-gray-200 group hover:shadow-xl transition duration-500">
+        <img src="/images/hankook dynapro.jpg" alt="" class="w-full h-64 object-contain p-4 border-b-1 border-b-gray-200 hover:border-b-1">
+        <!---- Add to Cart Bar ---->
+        <div class="hidden group-hover:inline-flex w-[100%]  h-12 items-center bg-stone-900 text-white border border-zinc-600">
+          <!-- left icon -->
+           <button class="w-12 h-full items-center justify-center border-r border-zinc-600 hover:bg-red-500">
+            <input type="checkbox" class="w-3 h-3 accent-white">
+           </button>
+           <!-- center Text -->
+            <button class="flex-1 h-full flex items-center justify-center font-semibold uppercase tracking-wide border-r border-zinc-600 hover:bg-red-500">
+              Add to Cart
+            </button>
+            <!-- Right Icon -->
+             <button class="w-12 h-full flex items-center justify-center hover:bg-red-500">
+              <input type="checkbox" class="w-3 h-3 accent-white">
+             </button>
+        </div>
+      <div class="p-4 text-center">
+        <h3 class="uppercase text-sm truncate hover:text-red-500">
+        HANKOOK DYNAPRO OFF-R...
+        </h3>
+        <!----stars---->
+        <div class="text-yellow-400 my-2">
+         *****
+        </div>
+        <p>$68.00</p>
+        </div>
+      </div>
+      <!-- Michelin Season Radial -->
+       <div class="relative bg-white border border-gray-200 group hover:shadow-xl transition duration-500">
+        <img src="/images/michelin_season_radial_tire.jpg" alt="" class="w-full h-64 object-contain p-4 border-b-1 border-b-gray-200 hover:border-b-1">
+        <!---- Add to Cart Bar ---->
+        <div class="hidden group-hover:inline-flex w-[100%]  h-12 items-center bg-stone-900 text-white border border-zinc-600">
+          <!-- left icon -->
+           <button class="w-12 h-full items-center justify-center border-r border-zinc-600 hover:bg-red-500">
+            <input type="checkbox" class="w-3 h-3 accent-white">
+           </button>
+           <!-- center Text -->
+            <button class="flex-1 h-full flex items-center justify-center font-semibold uppercase tracking-wide border-r border-zinc-600 hover:bg-red-500">
+              Add to Cart
+            </button>
+            <!-- Right Icon -->
+             <button class="w-12 h-full flex items-center justify-center hover:bg-red-500">
+              <input type="checkbox" class="w-3 h-3 accent-white">
+             </button>
+        </div>
+      <div class="p-4 text-center">
+        <h3 class="uppercase text-sm truncate hover:text-red-500">
+        MICHELIN SEASON RADIAL...
+        </h3>
+        <!----stars---->
+        <div class="text-yellow-400 my-2">
+         *****
+        </div>
+        <p>$150.00</p>
+        </div>
+      </div>
+      <!-- bluetooth v4.2 Radio AD.. -->
+       <div class="relative bg-white border border-gray-200 group hover:shadow-xl transition duration-500">
+        <img src="/images/bluetooth_v4.2_radio_adapter_1.jpg" alt="" class="w-full h-64 object-contain p-4 border-b-1 border-b-gray-200 hover:border-b-1">
+        <!---- Add to Cart Bar ---->
+        <div class="hidden group-hover:inline-flex w-[100%]  h-12 items-center bg-stone-900 text-white border border-zinc-600">
+          <!-- left icon -->
+           <button class="w-12 h-full items-center justify-center border-r border-zinc-600 hover:bg-red-500">
+            <input type="checkbox" class="w-3 h-3 accent-white">
+           </button>
+           <!-- center Text -->
+            <button class="flex-1 h-full flex items-center justify-center font-semibold uppercase tracking-wide border-r border-zinc-600 hover:bg-red-500">
+              Add to Cart
+            </button>
+            <!-- Right Icon -->
+             <button class="w-12 h-full flex items-center justify-center hover:bg-red-500">
+              <input type="checkbox" class="w-3 h-3 accent-white">
+             </button>
+        </div>
+      <div class="p-4 text-center">
+        <h3 class="uppercase text-sm truncate hover:text-red-500">
+        BLUETOOTH V4.2 RADIO....
+        </h3>
+        <!----stars---->
+        <div class="text-yellow-400 my-2">
+         *****
+        </div>
+        <p>$3.90</p>
+        </div>
+      </div>
+      <!-- 20X9 WHEELS FIT GMC C... -->
+       <div class="relative bg-white border border-gray-200 group hover:shadow-xl transition duration-500">
+        <img src="/images/20x9.jpg" alt="" class="w-full h-64 object-contain p-4 border-b-1 border-b-gray-200 hover:border-b-1">
+        <!---- Add to Cart Bar ---->
+        <div class="hidden group-hover:inline-flex w-[100%]  h-12 items-center bg-stone-900 text-white border border-zinc-600">
+          <!-- left icon -->
+           <button class="w-12 h-full items-center justify-center border-r border-zinc-600 hover:bg-red-500">
+            <input type="checkbox" class="w-3 h-3 accent-white">
+           </button>
+           <!-- center Text -->
+            <button class="flex-1 h-full flex items-center justify-center font-semibold uppercase tracking-wide border-r border-zinc-600 hover:bg-red-500">
+              Add to Cart
+            </button>
+            <!-- Right Icon -->
+             <button class="w-12 h-full flex items-center justify-center hover:bg-red-500">
+              <input type="checkbox" class="w-3 h-3 accent-white">
+             </button>
+        </div>
+      <div class="p-4 text-center">
+        <h3 class="uppercase text-sm truncate hover:text-red-500">
+        20X9 WHEELS FIT GMC C...
+        </h3>
+        <!----stars---->
+        <div class="text-yellow-400 my-2">
+         *****
+        </div>
+        <p>$100.00</p>
+        </div>
+      </div>
+      <!-- MICHELIN LTX MS2 ALLOZ -->
+       <div class="relative bg-white border border-gray-200 group hover:shadow-xl transition duration-500">
+        <img src="/images/michelin alloz.jpg" alt="" class="w-full h-64 object-contain p-4 border-b-1 border-b-gray-200 hover:border-b-1">
+        <!---- Add to Cart Bar ---->
+        <div class="hidden group-hover:inline-flex w-[100%]  h-12 items-center bg-stone-900 text-white border border-zinc-600">
+          <!-- left icon -->
+           <button class="w-12 h-full items-center justify-center border-r border-zinc-600 hover:bg-red-500">
+            <input type="checkbox" class="w-3 h-3 accent-white">
+           </button>
+           <!-- center Text -->
+            <button class="flex-1 h-full flex items-center justify-center font-semibold uppercase tracking-wide border-r border-zinc-600 hover:bg-red-500">
+              Add to Cart
+            </button>
+            <!-- Right Icon -->
+             <button class="w-12 h-full flex items-center justify-center hover:bg-red-500">
+              <input type="checkbox" class="w-3 h-3 accent-white">
+             </button>
+        </div>
+      <div class="p-4 text-center">
+        <h3 class="uppercase text-sm truncate hover:text-red-500">
+        MICHELIN LTX MS2 ALLOZ                                                                                                                                                                  
+        </h3>
+        <!----stars---->
+        <div class="text-yellow-400 my-2">
+         *****
+        </div>
+        <p>$250.00</p>
+        </div>
+      </div>
+      </div>
+    </div>
+    <!-- Deal of the day  -->
+      <!-- <div class="relative inline-block">  -->
+      <!-- left triangle -->
+       <!-- <div class="absolute top-0 left-0 w-0 h-0 border-t-[10px] border-r-[10px] border-t-red-800 border-r-transparent"> -->
+        <!-- right triangle -->
+          <!-- <div class="absolute top-0 right-0 w-0 h-0 border-t-[10px] border-l-[10x] border-t-red-800 border-l-transparent">  -->
+          <!-- </div>  -->
+         <!-- Main banner -->
+            <!-- <div class="bg-red-500 text-white font-bold text-2xl px-12 py-4 rounded-lg">  -->
+            <!-- DEAL OF THE DAY -->
+           <!-- </div>  -->
+       <!-- </div>  -->
+     <!-- </div> -->
+    <!-- Deal of the day image -->
+     <div class="relative flex justify-center gap-10 mt-10 items-center grid-lg-cols-2 grid-md-cols-1 grid-sm-cols-1 text-left">
+      <img src="/images/rims.jpg" alt="" class="flex justify-center items-center w-1/2 m-20 -ml-50 w-100">
+      <div class="mb-50">
+      <h1 class="hover:text-red-500 text-xl text-gray-800 font-[cinzel-black]">20X9 WHEELS FIT GMC CHEVY
+      </h1>
+       <h3 class="text-xl gap-4">
+        <span class="text-red-500">$100.00</span>
+        <span class="text-gray-500 line-through">$120.00</span>
+       </h3>
+       <p class="text-zinc-500 text-sm mt-5">Lorem ipsum dolor sit amet <br> consectetur adipisicing elit. Reiciendis, <br> reprehenderit...</p>
+       <div class="items-center flex justify-content gap-5">
+           <p class="border border-gray-300 flex flex-col p-2 px-5 mt-5 rounded">
+            <span>4573</span>
+            <span class="text-gray-400 text-sm">DAYS</span>
+           </p>
+           <p class="border border-gray-300 flex flex-col p-2 px-3 mt-5 rounded">
+            <span>11</span>
+            <span class="text-gray-400 text-sm">HRS</span>
+           </p>
+           <p class="border border-gray-300 flex flex-col p-2 px-3 mt-5 rounded">
+            <span>7</span>
+            <span class="text-gray-400 text-sm">MINS</span>
+           </p>
+           <p class="border border-gray-300 flex flex-col p-2 px-3 mt-5 rounded">
+            <span>54</span>
+            <span class="text-gray-400 text-sm">SECS</span>
+           </p>
+       </div>
+       <button class="text-white bg-red-500 p-2 px-4 mt-5 rounded font-[cinzel-black] text-sm font-[10]">ADD TO CART</button>
+      </div>
+     <img src="/images//carparts.jpg" alt="" class="mb-20">
+     </div>
+       <!-- NEW ARRIVALS -->
+       <p class="text-red-500 text-center font-[cinzel-black]">TOP NEW ON THIS WEEK</p>
+       <h2 class="text-4xl font-bold text-center mb-10 uppercase font-[cinzel-black]">
+        <span class="text-red-500 font-bold  items-center text-red-500">.</span>
+        NEW ARRRIVALS
+        <span class="text-red-500 font-bold  items-center text-red-500">.</span>
+      </h2>
+       <!-- CARTS -->
+       <div class="flex items-center grid-sm-col-1 grid-lg-col-3 grid-md-col-2 gap-5 w-full justify-center">
+      <!-- CAR LED HEADLIGHT -->
+       <div class="relative bg-white border border-gray-200 group hover:shadow-xl transition duration-500">
+        <img src="/images/CAR PRECEDENT.jpg" alt="" class="w-full h-64 object-contain p-4 border-b-1 border-b-gray-200 hover:border-b-1">
+        <!---- Add to Cart Bar ---->
+        <div class="hidden group-hover:inline-flex w-[100%]  h-12 items-center bg-stone-900 text-white border border-zinc-600">
+          <!-- left icon -->
+           <button class="w-12 h-full items-center justify-center border-r border-zinc-600 hover:bg-red-500">
+            <input type="checkbox" class="w-3 h-3 accent-white">
+           </button>
+           <!-- center Text -->
+            <button class="flex-1 h-full flex items-center justify-center font-semibold uppercase tracking-wide border-r border-zinc-600 hover:bg-red-500">
+              Add to Cart
+            </button>
+            <!-- Right Icon -->
+             <button class="w-12 h-full flex items-center justify-center hover:bg-red-500">
+              <input type="checkbox" class="w-3 h-3 accent-white">
+             </button>
+        </div>
+      <div class="p-4 text-center">
+        <h3 class="uppercase text-sm truncate hover:text-red-500">
+        CAR PRECEDENT LED HEADLIGHT
+        </h3>
+        <!----stars---->
+        <div class="text-yellow-400 my-2">
+         *****
+        </div>
+        <p>$86.00</p>
+        </div>
+      </div>
+      <!-- CAR EASY INSTALLATION -->
+        <div class="relative bg-white border border-gray-200 group hover:shadow-xl transition duration-500">
+        <img src="/images/car easy.jpg" alt="" class="w-full h-64 object-contain p-4 border-b-1 border-b-gray-200 hover:border-b-1">
+        <!---- Add to Cart Bar ---->
+        <div class="hidden group-hover:inline-flex w-[100%]  h-12 items-center bg-stone-900 text-white border border-zinc-600">
+          <!-- left icon -->
+           <button class="w-12 h-full items-center justify-center border-r border-zinc-600 hover:bg-red-500">
+            <input type="checkbox" class="w-3 h-3 accent-white">
+           </button>
+           <!-- center Text -->
+            <button class="flex-1 h-full flex items-center justify-center font-semibold uppercase tracking-wide border-r border-zinc-600 hover:bg-red-500">
+              Add to Cart
+            </button>
+            <!-- Right Icon -->
+             <button class="w-12 h-full flex items-center justify-center hover:bg-red-500">
+              <input type="checkbox" class="w-3 h-3 accent-white">
+             </button>
+        </div>
+      <div class="p-4 text-center">
+        <h3 class="uppercase text-sm truncate hover:text-red-500">
+        CAR PRECEDENT LED HEADLIGHT
+        </h3>
+        <!----stars---->
+        <div class="text-yellow-400 my-2">
+         *****
+        </div>
+        <p>$86.00</p>
+        </div>
+      </div>
+      <!-- EVOLUTION BRAKE KIT WITH DRIL -->
+       <div class="relative bg-white border border-gray-200 group hover:shadow-xl transition duration-500">
+        <img src="/images/evolution brake.jpg" alt="" class="w-full h-64 object-contain p-4 border-b-1 border-b-gray-200 hover:border-b-1">
+        <!---- Add to Cart Bar ---->
+        <div class="hidden group-hover:inline-flex w-[100%]  h-12 items-center bg-stone-900 text-white border border-zinc-600">
+          <!-- left icon -->
+           <button class="w-12 h-full items-center justify-center border-r border-zinc-600 hover:bg-red-500">
+            <input type="checkbox" class="w-3 h-3 accent-white">
+           </button>
+           <!-- center Text -->
+            <button class="flex-1 h-full flex items-center justify-center font-semibold uppercase tracking-wide border-r border-zinc-600 hover:bg-red-500">
+              Add to Cart
+            </button>
+            <!-- Right Icon -->
+             <button class="w-12 h-full flex items-center justify-center hover:bg-red-500">
+              <input type="checkbox" class="w-3 h-3 accent-white">
+             </button>
+        </div>
+      <div class="p-4 text-center">
+        <h3 class="uppercase text-sm truncate hover:text-red-500">
+        EVOLUTION BRAKE KIT WITH DRILL..
+        </h3>
+        <!----stars---->
+        <div class="text-yellow-400 my-2">
+         *****
+        </div>
+        <p>$85.00</p>
+        </div>
+      </div>
+      <!-- Discount starter and alternator -->
+       <div class="relative bg-white border border-gray-200 group hover:shadow-xl transition duration-500">
+        <img src="/images/discount starter.jpg" alt="" class="w-full h-64 object-contain p-4 border-b-1 border-b-gray-200 hover:border-b-1">
+        <!---- Add to Cart Bar ---->
+        <div class="hidden group-hover:inline-flex w-[100%]  h-12 items-center bg-stone-900 text-white border border-zinc-600">
+          <!-- left icon -->
+           <button class="w-12 h-full items-center justify-center border-r border-zinc-600 hover:bg-red-500">
+            <input type="checkbox" class="w-3 h-3 accent-white">
+           </button>
+           <!-- center Text -->
+            <button class="flex-1 h-full flex items-center justify-center font-semibold uppercase tracking-wide border-r border-zinc-600 hover:bg-red-500">
+              Add to Cart
+            </button>
+            <!-- Right Icon -->
+             <button class="w-12 h-full flex items-center justify-center hover:bg-red-500">
+              <input type="checkbox" class="w-3 h-3 accent-white">
+             </button>
+        </div>
+      <div class="p-4 text-center">
+        <h3 class="uppercase text-sm truncate hover:text-red-500">
+        DISCOUNT STARTER AND ALTERN...
+        </h3>
+        <!----stars---->
+        <div class="text-yellow-400 my-2">
+         *****
+        </div>
+        <p>$98.00</p>
+        </div>
+      </div>
+      </div>
+      <!-- BRAND AUTO PARTS -->
+       <div class="m-20 flex flex-col md:flex-row items-center gap-5 justify-center">
+         <img src="/images/item-1(1).jpg" alt="" class="w-full md:w-1/2 hover:opacity-50 duration-300 transition-opacity›‹">
+         <img src="/images/item-2(1).jpg" alt="" class="w-full md:w-1/2 hover:opacity-50 duration-300 transition-opacity>">
+       </div>
+       <!-- SHOP BY CATEGORIES  -->
+        <p class="text-red-500 text-center font-[cinzel-black]">TOP FEATURED COLLECTIONS</p>
+       <h2 class="text-4xl font-bold text-center mb-10 uppercase font-[cinzel-black]">
+        <span class="text-red-500 font-bold  items-center text-red-500">.</span>
+        SHOP BY CATEGORIES
+        <span class="text-red-500 font-bold  items-center text-red-500">.</span>
+      </h2>
+
+      <!-- FEATURED PRODUCTS -->
+       <div class="grid sm:grid-cols-1 md:grid-cols-2 lg:grid-cols-3 p-5 justify-center items-center">
+        <!-- card -->
+        <div class=" gap-2 flex border border-olive-50 transition duration-500 hover:shadow-2xl hover:translate-1 hover:opacity-150 rounded m-10 bg-olive-50 p-5">
+          <!-- image -->
+          <div class="w-32 flex-shrink-0">
+          <img src="/images/removebg.png" alt="" class="w-full h-auto">
+          </div>
+        <div class="flex-1 ">
+          <p class="text-xl font-serif mb-4 uppercase hover:text-red-500">WHEELS & TIRES</p>
+        <ul class="list-disc pl-6 text-zinc-900">
+          <li class="text-sm hover:text-red-500">Tires</li>
+          <li class="text-sm hover:text-red-500">Tires Accesories</li>
+          <li class="text-sm hover:text-red-500">Tires Chains</li>
+          <li class="text-sm hover:text-red-500">Wheels</li>
+          <li class="text-sm hover:text-red-500">Wheels Accessories</li>
+        </ul>
+         <button class="mt-6 bg-mist-950 text-white px-6 py-2 rounded font-semibold hover:bg-red-500 mb-2 flex w--100">View More</button>
+         </div>
+         </div>
+         <!-- card -->
+         <div class="flex border-olive-50 transition duration-500 hover:shadow-2xl hover:translate-1 hover:opacity-150 rounded m-10 bg-olive-50 p-5 gap-2">
+          <!-- image -->
+          <div class="w-32 flex-shrink-0">
+          <img src="/images/c2-removebg.png" alt="" class="w-full h-auto">
+          </div>
+        <div class="">
+          <p class="text-xl font-serif mb-4 uppercase hover:text-red-500">SMART DEVICES</p>
+        <ul class="list-disc pl-6 text-zinc-900">
+          <li class="text-sm hover:text-red-500">Dash Cam</li>
+          <li class="text-sm hover:text-red-500">Bluetooth Device</li>
+          <li class="text-sm hover:text-red-500">USB Connect</li>
+          <li class="text-sm hover:text-red-500">Screen TV</li>
+          <li class="text-sm hover:text-red-500">Speaker For Car</li>
+        </ul>
+         <button class="mt-6 bg-mist-950 text-white px-6 py-2 rounded font-semibold hover:bg-red-500 mb-2">View More</button>
+         </div>
+         </div>
+         <!-- card -->
+         <div class="flex border-olive-50 transition duration-500 hover:shadow-2xl hover:translate-1 hover:opacity-150 rounded m-10 bg-olive-50 p-5 gap-2">
+          <!-- image -->
+          <div class="w-32 flex-shrink-0">
+          <img src="/images/c3-removebg.png" alt="" class="w-full h-auto">
+          </div>
+        <div class="">
+          <p class="text-xl font-serif mb-4 uppercase hover:text-red-500">JEWELRY & WATCHES</p>
+        <ul class="list-disc pl-6 text-zinc-900">
+          <li class="text-sm hover:text-red-500">Car Oils</li>
+          <li class="text-sm hover:text-red-500">Brake Fluids</li>
+          <li class="text-sm hover:text-red-500">Body Repair</li>
+          <li class="text-sm hover:text-red-500">Power Steering Fluids</li>
+          <li class="text-sm hover:text-red-500">Transmission Fluids</li>
+        </ul>
+         <button class="mt-6 bg-mist-950 text-white px-6 py-2 rounded font-semibold hover:bg-red-500 mb-2">View More</button>
+         </div>
+         </div>
+         <!-- card -->
+         <div class="border-olive-50 transition duration-500 hover:shadow-2xl hover:translate-1 hover:opacity-150 rounded m-10 bg-olive-50 p-5 flex gap-2">
+          <!-- image -->
+          <div class="w-32  flex-shrink-0">
+          <img src="/images/c4-removebg.png" alt="" class="w-full h-auto">
+          </div>
+        <div class="">
+          <p class="text-xl font-serif mb-4 uppercase hover:text-red-500">LIGHTS & LIGHTING</p>
+        <ul class="list-disc pl-6 text-zinc-900">
+          <li class="text-sm hover:text-red-500">Headlights</li>
+          <li class="text-sm hover:text-red-500">Interior Lights</li>
+          <li class="text-sm hover:text-red-500">LED Tail Lights</li>
+          <li class="text-sm hover:text-red-500">Rotating Warning Lights</li>
+          <li class="text-sm hover:text-red-500">Lens Tape/Repair</li>
+        </ul>
+         <button class="mt-6 bg-mist-950 text-white px-6 py-2 rounded font-semibold hover:bg-red-500 mb-2">View More</button>
+         </div>
+         </div>
+         <!-- card -->
+         <div class="border-olive-50 transition duration-500 hover:shadow-2xl hover:translate-1 hover:opacity-150 rounded m-10 bg-olive-50 p-5 flex gap-2">
+          <!-- image -->
+          <div class="w-32  flex-shrink-0">
+          <img src="/images/c5-removebg.png" alt="" class="w-full h-auto">
+          </div>
+        <div class="">
+          <p class="text-xl font-serif mb-4 uppercase hover:text-red-500">REPLACEMENT PARTS</p>
+        <ul class="list-disc pl-6 text-zinc-900">
+          <li class="text-sm hover:text-red-500">Brake Parts</li>
+          <li class="text-sm hover:text-red-500">Shock & Suspension</li>
+          <li class="text-sm hover:text-red-500">Exhaust & Emission</li>
+          <li class="text-sm hover:text-red-500">Replacement Filter</li>
+          <li class="text-sm hover:text-red-500">Lighting & Electrical</li>
+        </ul>
+         <button class="mt-6 bg-mist-950 text-white px-6 py-2 rounded font-semibold hover:bg-red-500 mb-2">View More</button>
+         </div>
+         </div>
+         <!-- card -->
+         <div class="border-olive-50 transition duration-500 hover:shadow-2xl hover:translate-1 hover:opacity-150 rounded m-10 bg-olive-50 p-5 flex gap-2">
+          <!-- image -->
+          <div class="w-32  flex-shrink-0">
+          <img src="/images/c6-removebg.png" alt="" class="w-full h-auto">
+          </div>
+        <div class="">
+          <p class="text-xl font-serif mb-4 uppercase hover:text-red-500">AUTOMOTIVE & MOTORCYCLE</p>
+        <ul class="list-disc pl-6 text-zinc-900">
+          <li class="text-sm hover:text-red-500">Baby Car Seats</li>
+          <li class="text-sm hover:text-red-500">Diagnostic Tools</li>
+          <li class="text-sm hover:text-red-500">Car GPS & Accessories</li>
+          <li class="text-sm hover:text-red-500">Car DVRs</li>
+          <li class="text-sm hover:text-red-500">Car Electronics</li>
+        </ul>
+         <button class="mt-6 bg-mist-950 text-white px-6 py-2 rounded font-semibold hover:bg-red-500 mb-2">View More</button>
+         </div>
+         </div>
+       </div>
+       <!-- PARTNERSHIPS -->
+        <p class="text-red-500 text-center font-[cinzel-black]">TOP QUALITY PARTNERS</p>
+       <h2 class="text-4xl font-bold text-center mb-10 uppercase font-[cinzel-black]">
+        <span class="text-red-500 font-bold  items-center text-red-500">.</span>
+        SHOP BY BRANDS
+        <span class="text-red-500 font-bold  items-center text-red-500">.</span>
+      </h2>
+      <!-- IMAGES -->
+       <div class=" flex items-center border gap-11 border-gray-300 divide-x-5 divide-gray-300">
+        <img src="/images/item-1removebg.png" alt="">
+        <img src="/images/item-2removebg.png" alt="">
+        <img src="/images/item-3removebg.png" alt="">
+        <img src="/images/item-4-removebg.png" alt="">
+        <img src="/images/item-5-removebg.png" alt="">
+        <img src="/images/item-6-removebg.png" alt="">
+       </div>
+       <!-- LATEST BLOGS -->
+        <p class="text-red-500 text-center font-[cinzel-black] pt-15 text-sm">OUR RECENT POSTS</p>
+       <h2 class="text-4xl font-bold text-center mb-10 uppercase font-[cinzel-black]">
+        <span class="text-red-500 font-bold  items-center text-red-500">.</span>
+        LATEST BLOGS
+        <span class="text-red-500 font-bold  items-center text-red-500">.</span>
+      </h2>
+      <!-- BLOGS -->
+       <div class="flex flex-col md:flex-row  gap-10 m-10 hover:opacity-100 ">
+       <!-- BLOG 1 -->
+        <div class="space-y-4">
+         <img src="/images/blo6.jpg" alt="" class="w-70px h-auto hover:opacity-70">
+         <p class="text-neutral-600">2017-06-19</p>
+         <h3 class="font-serif hover:text-red-500">MOVING FROM TICKET SYSTEM TO <br> FORUM</h3>
+         <button class="bg-zinc-900 p-2 rounded text-olive-50 hover:bg-red-500">READ MORE</button>
+        </div>
+        <!-- BLOG 2 -->
+         <div class="space-y-4">
+         <img src="/images/blo1.jpg" alt="" class="w-70px h-auto hover:opacity-70">
+         <p class="text-neutral-600">2017-06-19</p>
+         <h3 class="font-serif hover:text-red-500">8 IDEAS TO GET YOUR SITE READY</h3>
+         <button class="bg-zinc-900 p-2 rounded text-olive-50 hover:bg-red-500">READ MORE</button>
+        </div>
+        <!-- BLOG 3 -->
+         <div class="space-y-4">
+         <img src="/images/blo3.jpg" alt="" class="w-70px h-auto hover:opacity-70">
+         <p class="text-neutral-600">2017-06-19</p>
+         <h3 class="font-serif hover:text-red-500">CUSTOMER SUPPORT NOTICE FOR HOLIDAY</h3>
+         <button class="bg-zinc-900 p-2 rounded text-olive-50 hover:bg-red-500">READ MORE</button>
+        </div>
+        <!-- BLOG 4 -->
+         <div class="space-y-4">
+         <img src="/images/blo4.jpg" alt="" class="w-70px h-auto hover:opacity-70">
+         <p class="text-neutral-600">2017-06-19</p>
+         <h3 class="font-serif hover:text-red-500">MAGENTO COMMUNITY EDITION RELEASED</h3>
+         <button class="bg-zinc-900 p-2 rounded text-olive-50 hover:bg-red-500">READ MORE</button>
+        </div>
+        </div>
+    <!--Catalog-->
+    <div class="flex gap-10 mt-20 bg-gray-100 items-center justify-center ">
+      <div class="max-w-7xl mx-auto">
+        <div class="grid grid-cols-1 md:grid-cols-4 lg:grid-cols-4  p-8">
+
+          <!--item 1-->
+      <div class="flex items-center gap-4">
+        <div class="w-16 h-16 rounded-full border border-gray-300 flex items-center justify-center text-3xl bg-gray-100">
+        <i class="fa-regular fa-truck" style="color: rgb(185, 15, 15);"></i>
+        </div>
+        <div>
+        <h4 class="font-semibold uppercase text-sm">FREE SHIPPING</h4>
+        <p class="text-gray-500 text-sm">On all orders over $99.00</p>
+      </div>
+      </div>
+
+      <!----item 2---->
+      <div class="flex items-center gap-4">
+        <div class="w-16 h-16 rounded-full border border-gray-300 flex items-center justify-center bg-gray-100 text-3xl">
+            <i class="fa-solid fa-money-bill-transfer" style="color: rgb(185, 15, 15);"></i>
+        </div>
+        <div>
+        <h4 class="font-semibold uppercase text-sm">MONEY GUARANTEE</h4> 
+        <P class="text-gray-500 text-sm">7 days money back guarantee</P>
+        </div>
+      </div>
+          <!---item 3--->
+        <div class="flex items-center gap-4 ">
+          <div class="w-16 h-16 rounded-full border border-gray-300 flex items-center justify-center bg-gray-100 text-3xl">
+           <i class="fa-solid fa-shield" style="color: rgb(185, 15, 15);"></i>
+          </div>
+          <div>
+        <h4 class="font-semibold uppercase text-sm">SAFE SHOPPING</h4>
+        <P class="text-gray-500 text-sm">Safe shopping guarantee</P>
+        </div>
+        </div>
+        <!---item 4--->
+        <div class="flex items-center gap-4">
+          <div class="w-16 h-16 rounded-full border border-gray-300 flex items-center justify-center bg-gray-100 text-3xl">
+            <i class="fa-solid fa-gears" style="color: rgb(185, 15, 15);"></i>
+          </div>
+          <div>
+        <h4 class="font-semibold uppercase text-sm">online support</h4>
+        <p class="text-gray-500 text-sm">We support 24/24h on day</p>
+        </div>
+      </div>
+      </div>
+    </div>
+    </div>
+    <!---footer information--->
+    <div class="flex mt-30 max-w-7xl mx-auto px-6">
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-10 ">
+
+        <!---content 1--->
+        <div>
+          <h3 class="text-xl font-bold upppercase mb-6">CONTACT US</h3>
+          <div class="flex gap-4 mb-6">
+            <span class="text-red-500 text-2xl">
+              <i class="fa-solid fa-location-dot" style="color: rgb(185, 15, 15);"></i>
+            </span>
+          <P class="text-gray-600">5611 Wellington Road, Suite <br>115, Gainesville, VA 20155</P>
+          </div>
+
+          <div class="flex gap-4 mb-6">
+            <span class="text-red-500 text-2xl"><i class="fa-solid fa-phone" style="color: rgb(185, 15, 15);"></i></span>
+            <p class="text-gray-600">888 9344 6000-8881234 <br>6789</p>
+          </div>
+
+          <div class="flex gap-4 mb-6">
+            <span class="text-red-500 text-2xl"><i class="fa-solid fa-envelope" style="color: rgb(185, 15, 15);"></i></span>
+            <p class="text-gray-600">autostore@gentech.com</p>
+          </div>
+          <div class="flex gap-4">
+             <span class="text-red-500 text-2xl"><i class="fa-solid fa-alarm-clock" style="color: rgb(185, 15, 15);"></i></span>
+             <p class="text-gray-600">7 Days a week from 10:00 <br> am to 6:00pm</p>
+          </div>
+        </div>
+
+        <!---content 2--->
+        <div>
+          <h3 class="text-xl font-bold uppercase mb-6">Store Location</h3>
+          <ul class="space-y-4 text-gray-600">
+            <li class="hover:text-red-500 hover:translate-x-5 transition-all duration-500 ease-in-out hover:list-['-'] cursor-pointer">Los Angeles-USA</li>
+            <li class="hover:text-red-500 hover:translate-x-5 transition-all duration-500 ease-in-out hover:list-['-'] cursor-pointer">California-USA</li>
+            <li class="hover:text-red-500 hover:translate-x-5 transition-all duration-500 ease-in-out hover:list-['-'] cursor-pointer">Bangkok-Thailand</li>
+            <li class="hover:text-red-500 hover:translate-x-5 transition-all duration-500 ease-in-out hover:list-['-'] cursor-pointer">New York-USA</li>
+            <li class="hover:text-red-500 hover:translate-x-5 transition-all duration-500 ease-in-out hover:list-['-'] cursor-pointer">Paris-France</li>
+            <li class="hover:text-red-500 hover:translate-x-5 transition-all duration-500 ease-in-out hover:list-['-'] cursor-pointer">London-England</li>
+          </ul>
+        </div>
+         <!---content 3--->
+         <div>
+          <h3 class="text-xl font-bold uppercase mb-6">Customr Service</h3>
+          <ul class="space-y-4 text-gray-600">
+            <li class="hover:text-red-500 hover:translate-x-5 transition-all duration-500 ease-in-out hover:list-['-'] cursor-pointer">Customer Service</li>
+            <li class="hover:text-red-500 hover:translate-x-5 transition-all duration-500 ease-in-out hover:list-['-'] cursor-pointer">Store Location</li>
+            <li class="hover:text-red-500 hover:translate-x-5 transition-all duration-500 ease-in-out hover:list-['-'] cursor-pointer">Shipping & Returns</li>
+            <li class="hover:text-red-500 hover:translate-x-5 transition-all duration-500 ease-in-out hover:list-['-'] cursor-pointer">Customer Feedback</li>
+            <li class="hover:text-red-500 hover:translate-x-5 transition-all duration-500 ease-in-out hover:list-['-'] cursor-pointer">Track Your Order</li>
+            <li class="hover:text-red-500 hover:translate-x-5 transition-all duration-500 ease-in-out hover:list-['-'] cursor-pointer">Help Center</li>
+          </ul>
+        </div>
+        
+        <!---content 4--->
+         <div>
+          <h3 class="text-xl font-bold uppercase mb-6">INFORMATION</h3>
+          <ul class="space-y-4 text-gray-600">
+            <li class="hover:text-red-500 hover:translate-x-5 transition-all duration-500 ease-in-out hover:list-['-'] cursor-pointer">Jacket & Coats</li>
+            <li class="hover:text-red-500 hover:translate-x-5 transition-all duration-500 ease-in-out hover:list-['-'] cursor-pointer">Jumpers & Cardigans</li>
+            <li class="hover:text-red-500 hover:translate-x-5 transition-all duration-500 ease-in-out hover:list-['-'] cursor-pointer">Caps & Hats</li>
+            <li class="hover:text-red-500 hover:translate-x-5 transition-all duration-500 ease-in-out hover:list-['-'] cursor-pointer">Shoes, Boots & Trainers</li>
+            <li class="hover:text-red-500 hover:translate-x-5 transition-all duration-500 ease-in-out hover:list-['-'] cursor-pointer">Hoodies & Sweatshirts</li>
+            <li class="hover:text-red-500 hover:translate-x-5 transition-all duration-500 ease-in-out hover:list-['-'] cursor-pointer">Underwear & Socks</li>
+          </ul>
+        </div>
+
+      </div>
+    </div>
+    <!----Newsletter and Social Icons---->
+    <section class="flex flex-col md:flex-row overflow-hidden rounded bg-gradient-to-r from-gray-700 to-black mx-10 my-10 -p-1 ">
+       <!----Social Icons---->
+       <div class="w-full md:w-1/3 bg-gray-700 p-8 grid-cols-2">
+         <div class="flex flex-wrap gap-3">
+          <a href="#" class="w-10 h-10 bg-white flex items-center justify-center rounded text-gray-600 hover:bg-red-500 hover:text-gray-50">
+          <i class="fa-brands fa-facebook-f"></i>
+         </a>
+         <a href="#" class="w-10 h-10 bg-white flex items-center justify-center rounded text-gray-600 hover:bg-red-500 hover:text-gray-50">
+          <i class="fa-brands fa-twitter"></i>
+         </a>
+         <a href="#" class="w-10 h-10 bg-white flex items-center justify-center rounded text-gray-600 hover:bg-red-500 hover:text-gray-50">
+          <i class="fa-brands fa-google"></i>
+         </a>
+         <a href="#" class="w-10 h-10 bg-white flex items-center justify-center rounded text-gray-600 hover:bg-red-500 hover:text-gray-50">
+          <i class="fa-brands fa-linkedin-in"></i>
+         </a>
+         <a href="#" class="w-10 h-10 bg-white flex items-center justify-center rounded text-gray-600 hover:bg-red-500 hover:text-gray-50">
+          <i class="fa-brands fa-pinterest"></i>
+         </a>
+         <a href="#" class="w-10 h-10 bg-white flex items-center justify-center rounded text-gray-600 hover:bg-red-500 hover:text-gray-50">
+          <i class="fa-brands fa-youtube"></i>
+         </a>
+        </div>
+       </div>
+       <!----Newsletter---->
+       <div class="flex-1 p-10">
+        <h2 class="text-white text-2xl font-bold uppercase mb-4">
+          Sign Up For Newsletter
+        </h2>
+        <form class="flex">
+          <input type="email"
+          placeholder="Your email address"
+          class="flex-1 px-5 py-3 outline-none bg-white">
+          <button 
+          type="submite"
+          class="bg-red-500 hover:bg-red-600 text-white px-8 font-semibold uppercase">
+            Subcribe
+          </button>
+        </form>
+       </div>
+    </section>
+    <!----SPONSORS---->
+        <div class="mb-10 flex">
+          <p class="ml-5 text-sm text-gray-600">SM Autostore from 2019 Demo Store. All Rights Reserved. Designed by <strong> DanielTech.com </strong></p>
+          <div class="items-center mx-10">
+            <img src="/Eduford /images/visa.png" alt="">
+           </div>
+        </div>
+  </body>
+</html>
